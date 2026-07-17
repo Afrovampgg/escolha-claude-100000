@@ -1,0 +1,6 @@
+{
+  "name": "Escolha Certa",
+  "description": "Um teste vocacional completo e interativo baseado no modelo RIASEC, com relatórios de carreira personalizados e fundamentados e checkout via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
